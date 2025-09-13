@@ -1,0 +1,91 @@
+.footer {
+  background: #f9f9f9;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  color: #555;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.footer-col {
+  flex: 1 1 160px;
+  min-width: 150px;
+}
+
+.footer-col h4 {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  color: #a05b23;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #666;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+  
+}
+
+.footer-col ul li a:hover {
+  color: #a05b23;
+  
+}
+.footer-col ul li {
+  transition: transform 0.2s ease; /* Smoothly animate the shift */
+}
+
+.footer-col ul li:hover {
+  transform: translateX(5px); /* Shift item 1px to the right */
+}
+
+.footer-bottom {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-bottom .logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.social-icons span,
+.payments span {
+  margin: 0 8px;
+  font-size: 1.2rem;
+}
+.social-icons span:hover{
+    color: #a05b23;
+}
+
+.payments {
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .footer-columns {
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer-bottom {
+    font-size: 0.9rem;
+  }
+}

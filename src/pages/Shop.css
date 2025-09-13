@@ -1,0 +1,190 @@
+.s-list{
+  position: absolute;
+  top: 250px;
+  left: 20px;
+  margin: 20px;
+ 
+}
+.s-list p{
+  color: gray;
+}
+.s-list p:hover{
+    color: black;
+    cursor: pointer;
+}
+.s-product_list{
+  display: flex;
+  justify-content: space-around;
+  margin-left: 200px;
+  text-align: center;
+  margin-top: 50px;
+}
+.s-product_list p{
+  color: gray;
+  line-height: 20px;
+}
+.s-product_list button{
+  padding: 10px;
+  padding-left: 100px;
+  padding-right: 100px;
+  background-color: white;
+  color: gray;
+  border: 1px solid gray;
+}
+.s-product_list button:hover{
+  background-color: black;
+ color: white;
+ transition: 0.6s;
+}
+.smart-style{
+  display: flex;
+  justify-content: space-around;
+}
+.sidebar {
+  width: 250px;
+  padding: 0px;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar-section {
+  margin-bottom: 30px;
+}
+
+.sidebar-section h3 {
+  font-size: 14px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Sizes */
+.sizes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.size-btn {
+  border: 1px solid #ccc;
+  background: white;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+.size-btn:hover {
+  background: black;
+  color: white;
+}
+
+
+
+
+/* -----------------------ani---------------- */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.s-product_list > div {
+  animation: fadeInUp 1s ease forwards;
+  opacity: 0;
+}
+
+.s-product_list > div:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.s-product_list > div:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.s-product_list > div:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.s-product_list > div {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 10px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.s-product_list > div:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.s-product_list button {
+  padding: 10px 20px;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.s-product_list button:hover {
+  background-color: #444;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+@keyframes slideFadeIn {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.top {
+  animation: slideFadeIn 1s ease-out;
+  font-size: 2.5rem;
+  margin: 20px;
+  text-align: center;
+}
+.s-list {
+  animation: fadeInSidebar 1s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInSidebar {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+/* Apply a general font to the whole page */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Title font style */
+h1, h3, h4, h6 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Sidebar font */
+.s-list p, .s-list h3, .s-list label {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+}
+
+/* Buttons */
+button {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+

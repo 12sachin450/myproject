@@ -1,0 +1,374 @@
+.product-details {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* Left Side */
+.product-gallery {
+  display: flex;
+  gap: 20px;
+}
+
+.thumbnail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.thumbnail-list img {
+  width: 80px;
+  height: 80px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.thumbnail-list img.active,
+.thumbnail-list img:hover {
+  border: 2px solid black;
+}
+
+.main-image img {
+  width: 350px;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Right Side */
+.product-info {
+  max-width: 500px;
+}
+
+.breadcrumb {
+  font-size: 14px;
+  color: gray;
+}
+
+h2 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.new-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #111;
+}
+
+.discount {
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.description {
+  margin: 15px 0;
+  line-height: 1.5;
+  color: #333;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+}
+
+.quantity button {
+  background: none;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.quantity span {
+  padding: 0 15px;
+}
+
+.add-cart {
+  padding: 10px 20px;
+  background: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-cart:hover {
+  background: #444;
+}
+
+.buy-now {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid black;
+  background: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.buy-now:hover {
+  background: black;
+  color: white;
+}
+
+.sku {
+  margin-top: 20px;
+  color: gray;
+  font-size: 14px;
+}
+
+.related-products {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.related-products h2 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.product-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  width: 250px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-img {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-img img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.product-card:hover .product-img img {
+  transform: scale(1.05);
+}
+
+.discount {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.icons {
+  position: absolute;
+  top: 50%;
+  right: -50px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: right 0.3s;
+}
+
+.icons svg {
+  background: #fff;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.product-card:hover .icons {
+  right: 10px;
+}
+
+.product-info {
+  padding: 15px;
+}
+
+.product-info .name {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.product-info .price {
+  font-size: 16px;
+  color: #333;
+}
+
+.old-price {
+  text-decoration: line-through;
+  margin-right: 5px;
+  color: #888;
+}
+
+.review {
+  font-size: 12px;
+  color: #777;
+}
+
+.bestseller {
+  text-align: center;
+  padding: 40px;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  position: relative;
+  background: #fff;
+  border: 1px solid #eee;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Discount badge */
+.discount {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #b30000;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  font-weight: 600;
+}
+
+/* Image hover swap */
+.img-box {
+  position: relative;
+  overflow: hidden;
+}
+.img-box img {
+  width: 100%;
+  transition: opacity 0.4s ease;
+}
+.hover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+.card:hover .hover-img {
+  opacity: 1;
+}
+.card:hover .main-img {
+  opacity: 0;
+}
+
+/* Hover icons */
+.icons {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.icons button {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 8px;
+  cursor: pointer;
+}
+.card:hover .icons {
+  opacity: 1;
+}
+
+/* Info Section */
+.info {
+  padding: 15px;
+}
+.brand {
+  font-size: 12px;
+  color: #999;
+  letter-spacing: 1px;
+}
+.name {
+  font-size: 14px;
+  margin: 5px 0;
+}
+.price {
+  font-size: 14px;
+  margin: 8px 0;
+}
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  margin-right: 5px;
+}
+.new-price {
+  font-weight: bold;
+  color: #000;
+}
+.add-btn {
+  background: none;
+  border: 1px solid #ddd;
+  padding: 10px 15px;
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.add-btn:hover {
+  background: black;
+  color: white;
+}
